@@ -1,0 +1,133 @@
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #2c3e50;
+}
+
+/* Contenedor principal */
+body > h1,
+body > form,
+body > ul {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+    color: #243b55;
+}
+
+/* Formulario */
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+/* Campos de entrada */
+input {
+    flex: 1;
+    min-width: 150px;
+    padding: 13px 15px;
+    border: 2px solid #e0e6ed;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #3498db;
+}
+
+input::placeholder {
+    color: #95a5a6;
+}
+
+/* Botón */
+button {
+    padding: 13px 25px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #2176ae;
+    transform: translateY(-2px);
+}
+
+/* Lista de productos */
+ul {
+    list-style: none;
+}
+
+/* Elementos de la lista */
+li {
+    background: white;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    transition: transform 0.2s ease;
+}
+
+li:hover {
+    transform: translateX(5px);
+}
+
+/* Botón Eliminar */
+button.eliminar {
+    background: #e74c3c;
+}
+
+button.eliminar:hover {
+    background: #c0392b;
+}
+
+/* Diseño para celulares */
+@media (max-width: 500px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    input,
+    button {
+        width: 100%;
+    }
+}
