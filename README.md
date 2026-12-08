@@ -1,0 +1,18 @@
+DESARROLLO BASADO EN PLATAFORMA "B"
+Estudiantes: 1. Navarrete Zambrano Jostyn Fabricio 2. Zambrano Cevallos Karla Patricia
+Usuarios de GitHub: 1. Jostyn-Navarrete 2. Karla-Zambrano1556
+
+Proyectos:
+Navarrete
+- clase10-mi-primer-backend
+- clase11-api-productos
+Zambrano
+- clase10-mi-primer-backend
+  Descripción: Práctica de desarrollo de Back-End, creación de un servidor que procese solicitudes a través de rutas.
+- clase11-api-productos
+  Descripción: Creación de una API con operaciones CRUD, utilizando métodos GET, POST, PUT y DELETE.
+
+Instrucciones de proyectos con Node.js:
+1. Ingrese a la carpeta del proyecto correspondiente.
+2. Ejecute el comando npm install para instalar las dependencias necesarias del archivo package.json.
+3. Ejecute el comando node server.js para iniciar el servidor.
