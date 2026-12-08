@@ -5,8 +5,9 @@ Usuarios de GitHub: 1. Jostyn-Navarrete 2. Karla-Zambrano1556
 Proyectos:
 Navarrete
 - clase10-mi-primer-backend
+  Descripción: Práctica de desarrollo de Back-End en la que se creó un servidor backend capaz de recibir y responder solicitudes mediante diferentes rutas..
 - clase11-api-productos
-Zambrano
+  Descripción: Creación una API para agregar, consultar, actualizar y eliminar productos utilizando los métodos GET, POST, PUT y DELETE.
 - clase10-mi-primer-backend
   Descripción: Práctica de desarrollo de Back-End, creación de un servidor que procese solicitudes a través de rutas.
 - clase11-api-productos
