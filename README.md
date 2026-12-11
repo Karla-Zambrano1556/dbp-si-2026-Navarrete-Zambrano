@@ -8,12 +8,16 @@ Navarrete
   Descripción: Práctica de desarrollo de Back-End en la que se creó un servidor backend capaz de recibir y responder solicitudes mediante diferentes rutas..
 - clase11-api-productos
   Descripción: Creación una API para agregar, consultar, actualizar y eliminar productos utilizando los métodos GET, POST, PUT y DELETE.
+- clase12-calculadora:
+  Descripción: Desarrollo de una calculadora utilizando HTML, CSS y JavaScript, con diseño mobile-first.
+
 Zambrano
 - clase10-mi-primer-backend
   Descripción: Práctica de desarrollo de Back-End, creación de un servidor que procese solicitudes a través de rutas.
 - clase11-api-productos
   Descripción: Creación de una API con operaciones CRUD, utilizando métodos GET, POST, PUT y DELETE.
-- clase12-calculadora: Desarrollo de una calculadora utilizando HTML, CSS y JavaScript, con diseño mobile-first.
+- clase12-calculadora:
+  Descripción: Desarrollo de una calculadora utilizando HTML, CSS y JavaScript, con diseño mobile-first.
 
 Instrucciones de proyectos con Node.js:
 1. Ingrese a la carpeta del proyecto correspondiente.
