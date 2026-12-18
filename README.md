@@ -10,6 +10,8 @@ Navarrete
   Descripción: Creación una API para agregar, consultar, actualizar y eliminar productos utilizando los métodos GET, POST, PUT y DELETE.
 - clase12-calculadora:
   Descripción: Desarrollo de una calculadora utilizando HTML, CSS y JavaScript, con diseño mobile-first.
+- clase13-ubicacion
+  Descripción: Creación de una aplicación web que permite obtener y guardar la ubicación del usuario, visualizarla en un mapa y conocer la distancia hasta la UTM, además de mostrar la precisión de la ubicación y la conexión a internet.
 
 Zambrano
 - clase10-mi-primer-backend
