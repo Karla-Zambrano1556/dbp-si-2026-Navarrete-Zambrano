@@ -16,8 +16,10 @@ Zambrano
   Descripción: Práctica de desarrollo de Back-End, creación de un servidor que procese solicitudes a través de rutas.
 - clase11-api-productos
   Descripción: Creación de una API con operaciones CRUD, utilizando métodos GET, POST, PUT y DELETE.
-- clase12-calculadora:
+- clase12-calculadora
   Descripción: Desarrollo de una calculadora utilizando HTML, CSS y JavaScript, con diseño mobile-first.
+- clase13-ubicacion
+  Descripción: Creación de una página web de geolocalización con ubicación de usuario, muestra de precisión, cálculo de distancia a la UTM y estado de conexión.
 
 Instrucciones de proyectos con Node.js:
 1. Ingrese a la carpeta del proyecto correspondiente.
